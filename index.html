@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>המציאות | מוצרים שווים</title>
+<meta name="description" content="כל המוצרים מהפוסטים של המציאות במקום אחד, ממוספרים. מוצרים שנמכרים בהמונים במחיר שווה.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230b0b0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%278%27 fill=%27%23ff5a1f%27/%3E%3C/svg%3E">
+<meta name="robots" content="index,follow">
+<link rel="preload" href="heebo.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:Heebo;src:url(heebo.woff) format("woff");font-weight:100 900;font-display:swap}
+:root{--o:#ff5a1f;--bg:#0b0b0b;--c:#171717;--l:#2a2a2a;--m:#9a9a9a}
+*{box-sizing:border-box;margin:0}
+body{font-family:Heebo,system-ui,Arial,sans-serif;background:var(--bg);color:#fff;line-height:1.35;-webkit-text-size-adjust:100%}
+header{padding:22px 16px 8px;text-align:center;border-top:4px solid var(--o)}
+.logo{font-weight:900;font-size:30px;letter-spacing:-.5px}.logo i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--o);margin-inline-start:8px}
+.sub{color:var(--m);font-size:15px;margin-top:4px}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 12px 8px;border-bottom:1px solid var(--l)}
+#q{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--l);background:var(--c);color:#fff}
+#q:focus{outline:2px solid var(--o);border-color:transparent}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font:inherit;font-size:14px;font-weight:600;padding:7px 14px;border-radius:99px;border:1px solid var(--l);background:var(--c);color:#ddd;cursor:pointer}
+.chip.on{background:var(--o);border-color:var(--o);color:#000}
+main{max-width:1000px;margin:0 auto;padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(min-width:640px){main{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){main{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--c);border:1px solid var(--l);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card.hit{border-color:var(--o);box-shadow:0 0 0 2px var(--o)}
+.im{position:relative;background:#fff;aspect-ratio:1}.im img{width:100%;height:100%;object-fit:contain;display:block}
+.num{position:absolute;top:8px;inset-inline-start:8px;background:var(--o);color:#000;font-weight:900;font-size:15px;padding:3px 10px;border-radius:99px}
+.bd{padding:10px 10px 12px;display:flex;flex-direction:column;gap:8px;flex:1}
+h2{font-size:15px;font-weight:700;line-height:1.3;flex:1}
+.pr{color:var(--m);font-size:14px}.pr b{color:var(--o);font-size:18px;font-weight:800}
+.buy{display:block;text-align:center;text-decoration:none;background:var(--o);color:#000;font-weight:800;font-size:16px;padding:13px 6px;border-radius:12px}
+.buy:active{transform:scale(.98)}
+#none{display:none;text-align:center;color:var(--m);padding:40px 16px;grid-column:1/-1}
+footer{max-width:700px;margin:8px auto 0;padding:16px 16px 40px;color:var(--m);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="logo"><i></i>המציאות</div><p class="sub">מוצרים שווים · כל המוצרים מהפוסטים, ממוספרים</p></header>
+<div class="tools"><input id="q" type="search" inputmode="search" placeholder="חיפוש לפי מספר או שם מוצר (למשל 12 או מקרן)" autocomplete="off"><div class="chips"><button class="chip on" data-c="">הכל</button><button class="chip" data-c="אלקטרוניקה">אלקטרוניקה</button><button class="chip" data-c="רכב">רכב</button><button class="chip" data-c="ספורט וכושר">ספורט וכושר</button><button class="chip" data-c="בית וגן">בית וגן</button><button class="chip" data-c="אופנת גברים">אופנת גברים</button><button class="chip" data-c="יופי ובריאות">יופי ובריאות</button><button class="chip" data-c="חיות מחמד">חיות מחמד</button><button class="chip" data-c="אופנת נשים">אופנת נשים</button><button class="chip" data-c="תכשיטים ושעונים">תכשיטים ושעונים</button><button class="chip" data-c="טלפונים ואביזרים">טלפונים ואביזרים</button><button class="chip" data-c="אמא וילד">אמא וילד</button><button class="chip" data-c="צעצועים ותחביבים">צעצועים ותחביבים</button><button class="chip" data-c="מכשירי חשמל ומטבח">מכשירי חשמל ומטבח</button></div></div>
+<main id="g">
+<article class="card" id="p1" data-n="1" data-c="אלקטרוניקה" data-t="מקרן Magcubic L018 נייטיב 1080P עם אנדרואיד 14">
+<div class="im"><span class="num">מס' 1</span><img src="img/1005008248195043.webp" alt="מקרן Magcubic L018 נייטיב 1080P עם אנדרואיד 14" width="240" height="240"></div>
+<div class="bd"><h2>מקרן Magcubic L018 נייטיב 1080P עם אנדרואיד 14</h2><div class="pr">בערך <b>403 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4eQSDMz" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p2" data-n="2" data-c="רכב" data-t="משאבת אוויר חשמלית MIJIA דגם 2D">
+<div class="im"><span class="num">מס' 2</span><img src="img/1005010323645968.webp" alt="משאבת אוויר חשמלית MIJIA דגם 2D" width="240" height="240"></div>
+<div class="bd"><h2>משאבת אוויר חשמלית MIJIA דגם 2D</h2><div class="pr">בערך <b>152 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3PhSF45" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p3" data-n="3" data-c="אלקטרוניקה" data-t="סוללת גיבוי Baseus 45W בנפח 10,000mAh">
+<div class="im"><span class="num">מס' 3</span><img src="img/1005010724501614.webp" alt="סוללת גיבוי Baseus 45W בנפח 10,000mAh" width="240" height="240"></div>
+<div class="bd"><h2>סוללת גיבוי Baseus 45W בנפח 10,000mAh</h2><div class="pr">בערך <b>145 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3Y78Pw1" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p4" data-n="4" data-c="ספורט וכושר" data-t="רצועות התנגדות כבדות במיוחד">
+<div class="im"><span class="num">מס' 4</span><img src="img/1005012986658635.webp" alt="רצועות התנגדות כבדות במיוחד" width="240" height="240"></div>
+<div class="bd"><h2>רצועות התנגדות כבדות במיוחד</h2><div class="pr">בערך <b>89 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2QsLzvn" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p5" data-n="5" data-c="בית וגן" data-t="מנורת לילה אלחוטית עם חיישן תנועה">
+<div class="im"><span class="num">מס' 5</span><img src="img/1005006860874836.webp" alt="מנורת לילה אלחוטית עם חיישן תנועה" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מנורת לילה אלחוטית עם חיישן תנועה</h2><div class="pr">בערך <b>8.4 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4pv3CpT" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p6" data-n="6" data-c="אלקטרוניקה" data-t="פס לד RGB עם USB ושלט (5 מטר)">
+<div class="im"><span class="num">מס' 6</span><img src="img/1005009116445500.webp" alt="פס לד RGB עם USB ושלט (5 מטר)" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>פס לד RGB עם USB ושלט (5 מטר)</h2><div class="pr">בערך <b>5.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3rOsQsh" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p7" data-n="7" data-c="אופנת גברים" data-t="תרמיל טקטי 25/50 ליטר עמיד למים">
+<div class="im"><span class="num">מס' 7</span><img src="img/1005013002638213.webp" alt="תרמיל טקטי 25/50 ליטר עמיד למים" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>תרמיל טקטי 25/50 ליטר עמיד למים</h2><div class="pr">בערך <b>77 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4Nezd0l" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p8" data-n="8" data-c="יופי ובריאות" data-t="סט מברשות איפור רכות">
+<div class="im"><span class="num">מס' 8</span><img src="img/1005012986748239.webp" alt="סט מברשות איפור רכות" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>סט מברשות איפור רכות</h2><div class="pr">בערך <b>9.7 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3tLVH3T" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p9" data-n="9" data-c="חיות מחמד" data-t="מזרקת מים אוטומטית ZYFeeder 2.2 ליטר">
+<div class="im"><span class="num">מס' 9</span><img src="img/1005008317667305.webp" alt="מזרקת מים אוטומטית ZYFeeder 2.2 ליטר" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מזרקת מים אוטומטית ZYFeeder 2.2 ליטר</h2><div class="pr">בערך <b>76 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3HXcCxP" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p10" data-n="10" data-c="בית וגן" data-t="מארגן איפור מסתובב 360°">
+<div class="im"><span class="num">מס' 10</span><img src="img/1005012993963343.webp" alt="מארגן איפור מסתובב 360°" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מארגן איפור מסתובב 360°</h2><div class="pr">בערך <b>8.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3yWB7Ev" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p11" data-n="11" data-c="יופי ובריאות" data-t="מברשת שיניים חשמלית Xiaomi MIJIA Pro">
+<div class="im"><span class="num">מס' 11</span><img src="img/1005008557791071.webp" alt="מברשת שיניים חשמלית Xiaomi MIJIA Pro" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מברשת שיניים חשמלית Xiaomi MIJIA Pro</h2><div class="pr">בערך <b>77 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3StDzlr" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p12" data-n="12" data-c="אופנת גברים" data-t="חגורת אבזם אוטומטית">
+<div class="im"><span class="num">מס' 12</span><img src="img/1005013357983173.webp" alt="חגורת אבזם אוטומטית" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>חגורת אבזם אוטומטית</h2><div class="pr">בערך <b>3.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4a1jBgd" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p13" data-n="13" data-c="בית וגן" data-t="קופסת אחסון גדולה מאקריליק לאספנות">
+<div class="im"><span class="num">מס' 13</span><img src="img/1005008430022431.webp" alt="קופסת אחסון גדולה מאקריליק לאספנות" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>קופסת אחסון גדולה מאקריליק לאספנות</h2><div class="pr">בערך <b>103 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2zSwvb7" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p14" data-n="14" data-c="אופנת נשים" data-t="כפפות חורף עם מסך מגע">
+<div class="im"><span class="num">מס' 14</span><img src="img/1005010155296561.webp" alt="כפפות חורף עם מסך מגע" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>כפפות חורף עם מסך מגע</h2><div class="pr">בערך <b>3.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4MwDAlb" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p15" data-n="15" data-c="תכשיטים ושעונים" data-t="שעון נירוסטה לגברים ADDIESDIVE">
+<div class="im"><span class="num">מס' 15</span><img src="img/1005005767485122.webp" alt="שעון נירוסטה לגברים ADDIESDIVE" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>שעון נירוסטה לגברים ADDIESDIVE</h2><div class="pr">בערך <b>115 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4PqsXWZ" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p16" data-n="16" data-c="טלפונים ואביזרים" data-t="מעמד מגנטי לטלפון לרכב">
+<div class="im"><span class="num">מס' 16</span><img src="img/1005006994627477.webp" alt="מעמד מגנטי לטלפון לרכב" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מעמד מגנטי לטלפון לרכב</h2><div class="pr">בערך <b>2.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4lbtmsZ" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p17" data-n="17" data-c="רכב" data-t="ארגז ארגון גדול לתא המטען">
+<div class="im"><span class="num">מס' 17</span><img src="img/1005013255337529.webp" alt="ארגז ארגון גדול לתא המטען" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>ארגז ארגון גדול לתא המטען</h2><div class="pr">בערך <b>122 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3Ow7FSD" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p18" data-n="18" data-c="יופי ובריאות" data-t="מסאג&#x27;ר פנים לניקוז לימפתי">
+<div class="im"><span class="num">מס' 18</span><img src="img/1005010439303643.webp" alt="מסאג&#x27;ר פנים לניקוז לימפתי" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מסאג&#x27;ר פנים לניקוז לימפתי</h2><div class="pr">בערך <b>5.5 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3TDnsK5" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p19" data-n="19" data-c="אמא וילד" data-t="מוניטור וידאו לתינוק 3.2 אינץ&#x27;">
+<div class="im"><span class="num">מס' 19</span><img src="img/1005007171042908.webp" alt="מוניטור וידאו לתינוק 3.2 אינץ&#x27;" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מוניטור וידאו לתינוק 3.2 אינץ&#x27;</h2><div class="pr">בערך <b>153 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3c7fhqZ" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p20" data-n="20" data-c="רכב" data-t="תאורת לד לתא מטען ברכב">
+<div class="im"><span class="num">מס' 20</span><img src="img/1005010285553270.webp" alt="תאורת לד לתא מטען ברכב" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>תאורת לד לתא מטען ברכב</h2><div class="pr">בערך <b>12 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3BsHNb3" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p21" data-n="21" data-c="חיות מחמד" data-t="מיטת כלבים בסגנון בית לכל עונות השנה">
+<div class="im"><span class="num">מס' 21</span><img src="img/1005010265957905.webp" alt="מיטת כלבים בסגנון בית לכל עונות השנה" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מיטת כלבים בסגנון בית לכל עונות השנה</h2><div class="pr">בערך <b>221 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3MLeiWz" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p22" data-n="22" data-c="צעצועים ותחביבים" data-t="כדור מעופף מסתובב עם לד">
+<div class="im"><span class="num">מס' 22</span><img src="img/1005007171007591.webp" alt="כדור מעופף מסתובב עם לד" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>כדור מעופף מסתובב עם לד</h2><div class="pr">בערך <b>4.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4CrCRT3" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p23" data-n="23" data-c="בית וגן" data-t="מארגן מגירות מתכוונן לכלי אוכל">
+<div class="im"><span class="num">מס' 23</span><img src="img/1005010653319714.webp" alt="מארגן מגירות מתכוונן לכלי אוכל" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מארגן מגירות מתכוונן לכלי אוכל</h2><div class="pr">בערך <b>75 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2QNHZTj" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p24" data-n="24" data-c="ספורט וכושר" data-t="מחזק אחיזה מתכוונן">
+<div class="im"><span class="num">מס' 24</span><img src="img/1005012986634622.webp" alt="מחזק אחיזה מתכוונן" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מחזק אחיזה מתכוונן</h2><div class="pr">בערך <b>6.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3GglDF3" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p26" data-n="26" data-c="חיות מחמד" data-t="כדור אינטראקטיבי לחתולים">
+<div class="im"><span class="num">מס' 26</span><img src="img/1005013266056870.webp" alt="כדור אינטראקטיבי לחתולים" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>כדור אינטראקטיבי לחתולים</h2><div class="pr">בערך <b>3.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4rhQjqt" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p27" data-n="27" data-c="אופנת נשים" data-t="תיק כתף גדול ומדויק">
+<div class="im"><span class="num">מס' 27</span><img src="img/1005009384136729.webp" alt="תיק כתף גדול ומדויק" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>תיק כתף גדול ומדויק</h2><div class="pr">בערך <b>102 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c43pJQrJ" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p28" data-n="28" data-c="רכב" data-t="מילוי רווח בין מושבי הרכב">
+<div class="im"><span class="num">מס' 28</span><img src="img/1005008660420186.webp" alt="מילוי רווח בין מושבי הרכב" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מילוי רווח בין מושבי הרכב</h2><div class="pr">בערך <b>4.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4dJ04Id" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p29" data-n="29" data-c="חיות מחמד" data-t="מתקן האכלה חכם אוטומטי לחיות מחמד">
+<div class="im"><span class="num">מס' 29</span><img src="img/1005007306852958.webp" alt="מתקן האכלה חכם אוטומטי לחיות מחמד" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מתקן האכלה חכם אוטומטי לחיות מחמד</h2><div class="pr">בערך <b>137 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3fLpkhT" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p30" data-n="30" data-c="אלקטרוניקה" data-t="רמקול בלוטות&#x27; מיני עמיד למים">
+<div class="im"><span class="num">מס' 30</span><img src="img/1005010037251642.webp" alt="רמקול בלוטות&#x27; מיני עמיד למים" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>רמקול בלוטות&#x27; מיני עמיד למים</h2><div class="pr">בערך <b>3.7 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c37lyG3R" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p31" data-n="31" data-c="צעצועים ותחביבים" data-t="מצלמת ילדים עם הדפסה מיידית">
+<div class="im"><span class="num">מס' 31</span><img src="img/1005007137433063.webp" alt="מצלמת ילדים עם הדפסה מיידית" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מצלמת ילדים עם הדפסה מיידית</h2><div class="pr">בערך <b>73 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2QjMEbB" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p32" data-n="32" data-c="אופנת גברים" data-t="כובע בייסבול כותנה">
+<div class="im"><span class="num">מס' 32</span><img src="img/1005006966285757.webp" alt="כובע בייסבול כותנה" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>כובע בייסבול כותנה</h2><div class="pr">בערך <b>5.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3FAlCH7" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p33" data-n="33" data-c="אופנת נשים" data-t="מעיל פרווה לנשים">
+<div class="im"><span class="num">מס' 33</span><img src="img/1005009962353648.webp" alt="מעיל פרווה לנשים" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מעיל פרווה לנשים</h2><div class="pr">בערך <b>241 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c43es7Wt" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p35" data-n="35" data-c="אופנת נשים" data-t="מעיל דמוי עור לנשים, שרוול ארוך">
+<div class="im"><span class="num">מס' 35</span><img src="img/1005010228767736.webp" alt="מעיל דמוי עור לנשים, שרוול ארוך" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מעיל דמוי עור לנשים, שרוול ארוך</h2><div class="pr">בערך <b>144 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3hpaP6h" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p36" data-n="36" data-c="בית וגן" data-t="וילון אורות כוכבים עם שלט">
+<div class="im"><span class="num">מס' 36</span><img src="img/1005010089232181.webp" alt="וילון אורות כוכבים עם שלט" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>וילון אורות כוכבים עם שלט</h2><div class="pr">בערך <b>3.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4CqNcez" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p37" data-n="37" data-c="תכשיטים ושעונים" data-t="שעון צלילה סולארי NORTH EDGE Triton">
+<div class="im"><span class="num">מס' 37</span><img src="img/1005009383994767.webp" alt="שעון צלילה סולארי NORTH EDGE Triton" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>שעון צלילה סולארי NORTH EDGE Triton</h2><div class="pr">בערך <b>152 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4DWuexr" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p38" data-n="38" data-c="אופנת נשים" data-t="תיק טוט בד גדול">
+<div class="im"><span class="num">מס' 38</span><img src="img/1005006953860689.webp" alt="תיק טוט בד גדול" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>תיק טוט בד גדול</h2><div class="pr">בערך <b>21 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3uD4N4z" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p39" data-n="39" data-c="ספורט וכושר" data-t="אקדח עיסוי פאשיה 2026">
+<div class="im"><span class="num">מס' 39</span><img src="img/1005008406340193.webp" alt="אקדח עיסוי פאשיה 2026" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>אקדח עיסוי פאשיה 2026</h2><div class="pr">בערך <b>74 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3rTi6br" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p40" data-n="40" data-c="אופנת נשים" data-t="קליפס שיער גדול (2 יחידות)">
+<div class="im"><span class="num">מס' 40</span><img src="img/1005012099742235.webp" alt="קליפס שיער גדול (2 יחידות)" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>קליפס שיער גדול (2 יחידות)</h2><div class="pr">בערך <b>3.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3zpNsFX" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p41" data-n="41" data-c="רכב" data-t="שואב אבק ידני נטען לרכב">
+<div class="im"><span class="num">מס' 41</span><img src="img/1005006995231269.webp" alt="שואב אבק ידני נטען לרכב" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>שואב אבק ידני נטען לרכב</h2><div class="pr">בערך <b>14 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3CgwYq5" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p42" data-n="42" data-c="ספורט וכושר" data-t="חבל קפיצה מתכוונן">
+<div class="im"><span class="num">מס' 42</span><img src="img/1005007010551154.webp" alt="חבל קפיצה מתכוונן" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>חבל קפיצה מתכוונן</h2><div class="pr">בערך <b>5.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c32CheS9" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p43" data-n="43" data-c="מכשירי חשמל ומטבח" data-t="מקציף חלב חשמלי נטען">
+<div class="im"><span class="num">מס' 43</span><img src="img/1005010530071556.webp" alt="מקציף חלב חשמלי נטען" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מקציף חלב חשמלי נטען</h2><div class="pr">בערך <b>6.3 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3CJapNn" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p44" data-n="44" data-c="רכב" data-t="מצלמת דרך כפולה 1080P">
+<div class="im"><span class="num">מס' 44</span><img src="img/1005006727775126.webp" alt="מצלמת דרך כפולה 1080P" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>מצלמת דרך כפולה 1080P</h2><div class="pr">בערך <b>22 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3FZNKZL" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<article class="card" id="p45" data-n="45" data-c="אופנת נשים" data-t="טייץ מותן גבוה עם כיסים">
+<div class="im"><span class="num">מס' 45</span><img src="img/1005007791242775.webp" alt="טייץ מותן גבוה עם כיסים" width="240" height="240" loading="lazy"></div>
+<div class="bd"><h2>טייץ מותן גבוה עם כיסים</h2><div class="pr">בערך <b>13 ₪</b></div>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3qUmtNR" target="_blank" rel="sponsored noopener">לקנייה באליאקספרס</a></div></article>
+<p id="none">לא נמצא מוצר. נסו מספר אחר או מילה אחרת.</p>
+</main>
+<footer>המחירים משוערים ועשויים להשתנות באתר. הקישורים הם קישורי שותפים: אם תרכשו דרכם ייתכן שנקבל עמלה, בלי תוספת עלות בשבילכם.</footer>
+<script>
+(function(){var q=document.getElementById('q'),cs=[].slice.call(document.querySelectorAll('.card')),ch=[].slice.call(document.querySelectorAll('.chip')),none=document.getElementById('none'),cat='';
+function f(){var t=q.value.trim().replace(/^(מס'?|מוצר|#)\s*/,'').toLowerCase(),k=0;
+cs.forEach(function(c){var ok=(!cat||c.dataset.c===cat)&&(!t||c.dataset.n===t||(!/^\d+$/.test(t)&&c.dataset.t.toLowerCase().indexOf(t)>-1)||(/^\d+$/.test(t)&&c.dataset.n===t));c.style.display=ok?'':'none';if(ok)k++});none.style.display=k?'':'block'}
+q.addEventListener('input',f);
+ch.forEach(function(b){b.addEventListener('click',function(){cat=b.dataset.c;ch.forEach(function(x){x.classList.toggle('on',x===b)});f()})});
+var m=location.hash.match(/^#p(\d+)$/);if(m){var e=document.getElementById('p'+m[1]);if(e){e.classList.add('hit');setTimeout(function(){e.scrollIntoView({block:'center'})},50)}}
+})();
+</script>
+</body>
+</html>
